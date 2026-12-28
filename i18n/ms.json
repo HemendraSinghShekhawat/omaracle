@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "benarkan semuanya",
   "permissions.auto": "apabila tidak pasti",
   "permissions.manual": "sebelum setiap perubahan",
-  "permissions.acts": "Dengan tetapan ini, %1 jarang sekali bertanya, ia terus melakukannya.",
   "permissions.own": "%1 mempunyai peraturannya sendiri tentang perkara yang ditanya.",
   "set.folder": "folder permulaan",
   "nospeech": "Untuk mendengar jawapan, jalankan setup-speech.sh dari folder pemalam.",

@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "дозволити все",
   "permissions.auto": "якщо не впевнений",
   "permissions.manual": "перед кожною зміною",
-  "permissions.acts": "%1 із цим налаштуванням майже ніколи не запитує, а одразу діє.",
   "permissions.own": "%1 має власні правила, коли запитувати.",
   "set.folder": "початкова тека",
   "nospeech": "Щоб чути відповіді, запустіть setup-speech.sh з теки плагіна.",

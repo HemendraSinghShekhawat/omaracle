@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "permite totul",
   "permissions.auto": "când nu e sigur",
   "permissions.manual": "înainte de orice modificare",
-  "permissions.acts": "Cu această opțiune, %1 nu întreabă aproape niciodată, pur și simplu acționează.",
   "permissions.own": "%1 are propriile reguli despre când întreabă.",
   "set.folder": "dosar de pornire",
   "nospeech": "Ca să auzi răspunsurile, rulează setup-speech.sh din dosarul pluginului.",

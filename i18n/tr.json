@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "her şeye izin ver",
   "permissions.auto": "emin değilse",
   "permissions.manual": "her değişiklikten önce",
-  "permissions.acts": "%1 bu ayarla neredeyse hiç sormaz, doğrudan yapar.",
   "permissions.own": "%1 ne zaman soracağına kendi kurallarıyla karar verir.",
   "set.folder": "başlangıç klasörü",
   "nospeech": "Yanıtları duymak için eklentinin klasöründen setup-speech.sh dosyasını çalıştırın.",

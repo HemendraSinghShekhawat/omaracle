@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "дозволи све",
   "permissions.auto": "кад није сигуран",
   "permissions.manual": "пре сваке измене",
-  "permissions.acts": "%1 са овим скоро никад не пита, него једноставно ради.",
   "permissions.own": "%1 има сопствена правила о томе шта пита.",
   "set.folder": "почетна фасцикла",
   "nospeech": "Да бисте чули одговоре, покрените setup-speech.sh из фасцикле додатка.",

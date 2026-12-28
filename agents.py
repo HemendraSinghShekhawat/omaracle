@@ -845,9 +845,14 @@ AGENTS = {
 }
 # These ask before every change when they are told to. The others have rules of their own.
 ASKS = ("claude", "codex", "grok", "pi", "local", "opencode", "kilo")
-# Unless told to ask, these just do things.
+# These can't tell what is safe: unless told to ask, they just do things.
 ACTS = ("pi", "local", "opencode", "kilo")
 PROGRAMS = {"local": "pi", "hermes": "hermes-acp"}
+
+
+def permitted(name, permissions):
+  """What the setting means for this agent: one that can't be unsure asks before every change, until the user chose "never"."""
+  return "manual" if permissions == "auto" and name in ACTS else permissions
 
 
 def trouble(name):

@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "luba kõik",
   "permissions.auto": "kahtluse korral",
   "permissions.manual": "enne iga muudatust",
-  "permissions.acts": "%1 ei küsi selle valikuga peaaegu kunagi, vaid lihtsalt tegutseb.",
   "permissions.own": "%1 järgib küsimisel oma reegleid.",
   "set.folder": "algkaust",
   "nospeech": "Vastuste kuulmiseks käivita pistikprogrammi kaustast setup-speech.sh.",

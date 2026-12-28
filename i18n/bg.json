@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "разреши всичко",
   "permissions.auto": "когато не е сигурен",
   "permissions.manual": "преди всяка промяна",
-  "permissions.acts": "С тази настройка %1 почти никога не пита, а направо действа.",
   "permissions.own": "%1 има собствени правила кога да пита.",
   "set.folder": "начална папка",
   "nospeech": "За да чуваш отговорите, стартирай setup-speech.sh от папката на приставката.",

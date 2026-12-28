@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "permet-ho tot",
   "permissions.auto": "en cas de dubte",
   "permissions.manual": "abans de cada canvi",
-  "permissions.acts": "Amb això, %1 gairebé mai no pregunta, simplement ho fa.",
   "permissions.own": "%1 té les seves pròpies regles sobre què pregunta.",
   "set.folder": "carpeta inicial",
   "nospeech": "Per sentir les respostes, executa setup-speech.sh des de la carpeta del complement.",

@@ -1,4 +1,4 @@
-// Pi never asks before it does something. With "before every change" in Omaracle's settings, this has it ask there.
+// Pi never asks before it does something. This has it ask in Omaracle, unless the user chose "never" in the settings.
 const READS = ["read", "grep", "find", "ls"]
 
 export default function (pi) {

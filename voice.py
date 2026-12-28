@@ -843,7 +843,7 @@ class Voice:
     if not self.agent or not self.busy:
       name, folder = self.settings["agent"] or default_agent(), self.settings.folder()
       trouble = agents.trouble(name) if name else "noagent"
-      if self.agent and (trouble or (self.agent.name, self.agent.folder, self.agent.permissions) != (name, folder, self.settings["permissions"])):
+      if self.agent and (trouble or (self.agent.name, self.agent.folder, self.agent.permissions) != (name, folder, agents.permitted(name, self.settings["permissions"]))):
         self.leave()
       if trouble:
         self.hand_over(name, text, trouble)
@@ -857,7 +857,7 @@ class Voice:
 
   def start(self, name, folder, resume=None):
     try:
-      self.agent = agents.start(name, self.events, self.settings["permissions"], folder, resume)
+      self.agent = agents.start(name, self.events, agents.permitted(name, self.settings["permissions"]), folder, resume)
     except OSError as e:
       self.emit("error", what="agent", detail=str(e))
       return False
@@ -867,7 +867,7 @@ class Voice:
 
   def hand_over(self, name, text, trouble):
     """To a terminal, where `omarchy agent` can install or start what's missing, but asks for no permission."""
-    if trouble == "noagent" or self.settings["permissions"] == "manual":
+    if trouble == "noagent" or agents.permitted(name, self.settings["permissions"]) == "manual":
       self.emit("error", what=trouble, detail=name)
     else:
       if self.aloud:

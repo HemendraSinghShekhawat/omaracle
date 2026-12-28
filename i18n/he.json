@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "לאפשר הכול",
   "permissions.auto": "במקרה של ספק",
   "permissions.manual": "לפני כל שינוי",
-  "permissions.acts": "עם ההגדרה הזאת %1 כמעט אף פעם לא שואל, אלא פשוט פועל.",
   "permissions.own": "ל-%1 יש כללים משלו לגבי מה לשאול.",
   "set.folder": "תיקיית התחלה",
   "nospeech": "כדי לשמוע תשובות, הריצו את setup-speech.sh מתיקיית התוסף.",

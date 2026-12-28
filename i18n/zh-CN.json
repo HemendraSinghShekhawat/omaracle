@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "允许一切",
   "permissions.auto": "不确定时",
   "permissions.manual": "每次更改前",
-  "permissions.acts": "选择此项时，%1 几乎从不询问，而是直接执行。",
   "permissions.own": "%1 对何时询问有自己的规则。",
   "set.folder": "起始文件夹",
   "nospeech": "要听到回复，请运行插件文件夹中的 setup-speech.sh。",

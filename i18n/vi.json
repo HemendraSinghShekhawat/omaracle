@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "cho phép tất cả",
   "permissions.auto": "khi không chắc",
   "permissions.manual": "trước mỗi thay đổi",
-  "permissions.acts": "Với tùy chọn này, %1 hầu như không bao giờ hỏi mà làm luôn.",
   "permissions.own": "%1 có quy tắc riêng về việc khi nào cần hỏi.",
   "set.folder": "thư mục bắt đầu",
   "nospeech": "Để nghe câu trả lời, hãy chạy setup-speech.sh từ thư mục của plugin.",

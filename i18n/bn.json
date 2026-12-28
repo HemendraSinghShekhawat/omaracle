@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "সবকিছুর অনুমতি দিন",
   "permissions.auto": "সন্দেহ হলে",
   "permissions.manual": "প্রতিটি পরিবর্তনের আগে",
-  "permissions.acts": "এই সেটিংয়ে %1 প্রায় কখনোই জিজ্ঞেস করে না, সরাসরি কাজ করে ফেলে।",
   "permissions.own": "কী জিজ্ঞেস করবে, সে বিষয়ে %1-এর নিজস্ব নিয়ম আছে।",
   "set.folder": "শুরুর ফোল্ডার",
   "nospeech": "উত্তর শুনতে প্লাগইনের ফোল্ডার থেকে setup-speech.sh চালান।",

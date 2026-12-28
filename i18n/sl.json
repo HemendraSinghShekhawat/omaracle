@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "dovoli vse",
   "permissions.auto": "ko ni prepričan",
   "permissions.manual": "pred vsako spremembo",
-  "permissions.acts": "%1 s to izbiro skoraj nikoli ne vpraša, ampak kar ukrepa.",
   "permissions.own": "%1 ima lastna pravila, kdaj vpraša.",
   "set.folder": "začetna mapa",
   "nospeech": "Če želite slišati odgovore, zaženite setup-speech.sh iz mape vtičnika.",

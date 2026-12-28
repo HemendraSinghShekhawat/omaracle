@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "सब कुछ की अनुमति दें",
   "permissions.auto": "संदेह होने पर",
   "permissions.manual": "हर बदलाव से पहले",
-  "permissions.acts": "इस विकल्प में %1 लगभग कभी नहीं पूछता, सीधे काम कर देता है।",
   "permissions.own": "कब पूछना है, इसके लिए %1 के अपने नियम हैं।",
   "set.folder": "शुरुआती फ़ोल्डर",
   "nospeech": "जवाब सुनने के लिए प्लगइन के फ़ोल्डर से setup-speech.sh चलाएँ।",

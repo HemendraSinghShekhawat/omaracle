@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "izinkan semuanya",
   "permissions.auto": "saat ragu",
   "permissions.manual": "sebelum setiap perubahan",
-  "permissions.acts": "%1 hampir tidak pernah bertanya dengan pilihan ini, langsung bertindak.",
   "permissions.own": "%1 punya aturan sendiri tentang kapan bertanya.",
   "set.folder": "folder awal",
   "nospeech": "Untuk mendengar jawaban, jalankan setup-speech.sh dari folder plugin.",

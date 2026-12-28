@@ -167,8 +167,9 @@ Column {
   Choices {
     width: parent.width
     label: root.strings.t("set.permissions")
-    options: ["never", "auto", "manual"].map(function(v) { return { value: v, label: root.strings.t("permissions." + v) } })
-    value: String(root.now.permissions)
+    // An agent that can't be unsure asks before every change instead.
+    options: (root.now.acts === true ? ["never", "manual"] : ["never", "auto", "manual"]).map(function(v) { return { value: v, label: root.strings.t("permissions." + v) } })
+    value: root.now.acts === true && root.now.permissions === "auto" ? "manual" : String(root.now.permissions)
     onPicked: function(value) { root.pickPermissions(value) }
   }
   Text {
@@ -198,13 +199,13 @@ Column {
   }
   Text {
     width: parent.width
-    visible: !root.confirming && (root.now.permissions === "never" || (root.now.permissions === "manual" ? root.now.asks === false : root.now.acts === true))
+    visible: !root.confirming && (root.now.permissions === "never" || (root.now.permissions === "manual" && root.now.asks === false))
     textFormat: Text.PlainText
     wrapMode: Text.Wrap
     color: Commons.Color.muted
     font.family: Style.font.family
     font.pixelSize: Style.font.body
-    text: root.strings.t(root.now.permissions === "never" ? "permissions.all" : root.now.permissions === "manual" ? "permissions.own" : "permissions.acts").replace("%1", String(root.now.using))
+    text: root.strings.t(root.now.permissions === "never" ? "permissions.all" : "permissions.own").replace("%1", String(root.now.using))
   }
   Choices {
     width: parent.width

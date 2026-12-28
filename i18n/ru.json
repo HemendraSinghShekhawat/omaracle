@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "разрешить всё",
   "permissions.auto": "если не уверен",
   "permissions.manual": "перед каждым изменением",
-  "permissions.acts": "%1 с этой настройкой почти никогда не спрашивает, а сразу действует.",
   "permissions.own": "У %1 свои правила, когда спрашивать.",
   "set.folder": "начальная папка",
   "nospeech": "Чтобы слышать ответы, запустите setup-speech.sh из папки плагина.",

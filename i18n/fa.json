@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "اجازهٔ همه‌چیز",
   "permissions.auto": "هنگام تردید",
   "permissions.manual": "پیش از هر تغییر",
-  "permissions.acts": "⁨%1⁩ با این گزینه تقریباً هیچ‌وقت نمی‌پرسد و کار را مستقیم انجام می‌دهد.",
   "permissions.own": "⁨%1⁩ برای اینکه چه چیزی را بپرسد قواعد خودش را دارد.",
   "set.folder": "پوشهٔ شروع",
   "nospeech": "برای شنیدن پاسخ‌ها، setup-speech.sh را از پوشهٔ افزونه اجرا کنید.",

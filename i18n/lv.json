@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "atļaut visu",
   "permissions.auto": "kad šaubās",
   "permissions.manual": "pirms katras izmaiņas",
-  "permissions.acts": "%1 ar šo izvēli gandrīz nekad nejautā, bet uzreiz rīkojas.",
   "permissions.own": "%1 ir savi noteikumi, kad jautāt.",
   "set.folder": "sākuma mape",
   "nospeech": "Lai dzirdētu atbildes, palaidiet setup-speech.sh no spraudņa mapes.",

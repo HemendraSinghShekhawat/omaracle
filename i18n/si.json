@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "සියල්ලට අවසර දෙන්න",
   "permissions.auto": "සැක ඇති විට",
   "permissions.manual": "සෑම වෙනසකටම පෙර",
-  "permissions.acts": "මෙම සැකසීම සමඟ %1 බොහෝ දුරට විමසන්නේ නැත, කෙලින්ම වැඩ කරයි.",
   "permissions.own": "විමසිය යුතු දේ ගැන %1 හට තමන්ගේම නීති ඇත.",
   "set.folder": "ආරම්භක ෆෝල්ඩරය",
   "nospeech": "පිළිතුරු ඇසීමට ප්ලගිනයේ ෆෝල්ඩරයෙන් setup-speech.sh ධාවනය කරන්න.",

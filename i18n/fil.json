@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "payagan ang lahat",
   "permissions.auto": "kapag hindi sigurado",
   "permissions.manual": "bago ang bawat pagbabago",
-  "permissions.acts": "Sa setting na ito, halos hindi nagtatanong ang %1, basta na lang nitong ginagawa ang mga bagay.",
   "permissions.own": "May sariling mga patakaran ang %1 kung ano ang itatanong nito.",
   "set.folder": "panimulang folder",
   "nospeech": "Para marinig ang mga sagot, patakbuhin ang setup-speech.sh mula sa folder ng plugin.",

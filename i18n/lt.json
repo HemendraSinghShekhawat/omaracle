@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "leisti viską",
   "permissions.auto": "kai abejoja",
   "permissions.manual": "prieš kiekvieną pakeitimą",
-  "permissions.acts": "%1 su šia parinktimi beveik niekada neklausia, o iškart veikia.",
   "permissions.own": "%1 turi savo taisykles, kada klausti.",
   "set.folder": "pradinis aplankas",
   "nospeech": "Kad girdėtumėte atsakymus, paleiskite setup-speech.sh iš papildinio aplanko.",

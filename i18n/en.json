@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "allow everything",
   "permissions.auto": "when unsure",
   "permissions.manual": "before every change",
-  "permissions.acts": "%1 hardly ever asks with this, it just does things.",
   "permissions.own": "%1 has rules of its own for what it asks.",
   "set.folder": "start folder",
   "nospeech": "To hear replies, run setup-speech.sh from the plugin's folder.",

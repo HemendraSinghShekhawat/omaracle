@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "permitir tudo",
   "permissions.auto": "em caso de dúvida",
   "permissions.manual": "antes de cada alteração",
-  "permissions.acts": "Com esta opção, %1 quase nunca pergunta, simplesmente age.",
   "permissions.own": "%1 tem as suas próprias regras sobre quando perguntar.",
   "set.folder": "pasta inicial",
   "nospeech": "Para ouvir as respostas, execute setup-speech.sh a partir da pasta do plugin.",

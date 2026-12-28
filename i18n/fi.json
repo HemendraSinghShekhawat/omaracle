@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "salli kaikki",
   "permissions.auto": "kun se on epävarma",
   "permissions.manual": "ennen jokaista muutosta",
-  "permissions.acts": "%1 ei kysy tällä juuri koskaan, vaan toimii suoraan.",
   "permissions.own": "%1 noudattaa omia sääntöjään siitä, milloin se kysyy.",
   "set.folder": "aloituskansio",
   "nospeech": "Jos haluat kuulla vastaukset, suorita setup-speech.sh lisäosan kansiosta.",

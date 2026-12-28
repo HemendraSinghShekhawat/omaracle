@@ -68,7 +68,8 @@ language they are asked in, or with the buttons. Corrections are welcome: the te
 | Amp, Crush, DeepSeek Harness, Freebuff, Muse, OpenClaw, Ori | open in a terminal with what you said, each time as a new conversation |
 
 An agent that isn't installed, or a local model that isn't running, also opens in a terminal, where Omarchy sets it up.
-`omarchy agent` asks for no permission there, so with "before every change" Omaracle says so instead of opening it.
+`omarchy agent` asks for no permission there, so with "before every change", and for Pi, the local model, OpenCode and Kilo
+unless you chose "never", Omaracle says what's missing instead of opening it.
 
 ## Use
 
@@ -95,7 +96,8 @@ answers a question the agent asked, and does nothing while the screen is locked;
 
 Point at the orb and choose "settings": the shortcut, the agent and the dictation app (voice input), whether replies are read aloud, whether they also show as text, the voice and
 its speed, the size of the orb, whether the agent asks never, only when unsure or before every change, and the folder it starts in. A new folder
-or another agent starts a new conversation.
+or another agent starts a new conversation. Pi, the local model, OpenCode and Kilo can't tell when to be unsure, so they have only never and
+before every change, which is what they start with.
 
 They are saved in `~/.config/omaracle/settings.json`, the size and place of the orb in
 `~/.local/state/omaracle-place.json`. The agent and the dictation app follow Omarchy's
@@ -113,8 +115,8 @@ defaults until you choose "custom", which offers the installed ones that Omaracl
 - What you said goes to your agent, as if you had typed it there. It isn't passed in arguments, where other users of the
   computer could read it.
 - The agent can run commands and change files. Claude, Grok and Codex decide by themselves what is safe, as with
-  `omarchy agent`; what Claude and Grok won't decide they ask you, while Codex has it reviewed by another model. Pi, OpenCode
-  and Kilo mostly just do it. "Before every change" in the settings has all of these ask you first. If you change that while
+  `omarchy agent`; what Claude and Grok won't decide they ask you, while Codex has it reviewed by another model. Pi, the local
+  model, OpenCode and Kilo ask you before every change. "Before every change" in the settings has all of these do so. If you change that while
   one of them works, it counts from your next request; with Claude, at once.
 - Only a plain yes in the language of the question allows something, not thanks or a yes in another language, only this once, and only what was already asked when you began to talk. What is too long
   to show is refused.

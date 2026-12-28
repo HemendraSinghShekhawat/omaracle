@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "tillat alt",
   "permissions.auto": "når den er i tvil",
   "permissions.manual": "før hver endring",
-  "permissions.acts": "%1 spør nesten aldri med dette valget, den bare gjør ting.",
   "permissions.own": "%1 har egne regler for hva den spør om.",
   "set.folder": "startmappe",
   "nospeech": "Kjør setup-speech.sh fra pluginens mappe for å høre svar.",

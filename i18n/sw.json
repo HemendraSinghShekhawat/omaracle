@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "ruhusu kila kitu",
   "permissions.auto": "inapokuwa na shaka",
   "permissions.manual": "kabla ya kila badiliko",
-  "permissions.acts": "Kwa mpangilio huu, %1 huuliza mara chache sana, hufanya mambo moja kwa moja.",
   "permissions.own": "%1 ina kanuni zake yenyewe kuhusu inachouliza.",
   "set.folder": "folda ya kuanzia",
   "nospeech": "Ili kusikia majibu, endesha setup-speech.sh kutoka kwenye folda ya programu-jalizi.",

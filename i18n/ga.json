@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "ceadaigh gach rud",
   "permissions.auto": "nuair atá sé éiginnte",
   "permissions.manual": "roimh gach athrú",
-  "permissions.acts": "Leis seo, is annamh a fhiafraíonn %1 aon rud, déanann sé rudaí láithreach.",
   "permissions.own": "Tá a rialacha féin ag %1 faoi na rudaí a fhiafraíonn sé.",
   "set.folder": "fillteán tosaigh",
   "nospeech": "Chun freagraí a chloisteáil, rith setup-speech.sh ó fhillteán an fhorlíontáin.",

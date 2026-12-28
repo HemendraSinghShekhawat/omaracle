@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "tillåt allt",
   "permissions.auto": "vid tveksamhet",
   "permissions.manual": "före varje ändring",
-  "permissions.acts": "%1 frågar nästan aldrig med det här valet, den bara agerar.",
   "permissions.own": "%1 har egna regler för när den frågar.",
   "set.folder": "startmapp",
   "nospeech": "Kör setup-speech.sh från pluginets mapp för att höra svar.",

@@ -448,6 +448,19 @@ class Conversation(unittest.TestCase):
       popen.assert_not_called()
       self.assertEqual(self.errors()[-1], what)
 
+  def test_the_terminal_is_no_way_around_asking_without_a_choice_either(self):
+    for setting, opens in (("auto", False), ("never", True)):
+      self.voice.settings.put(permissions=setting)
+      for name, there, what in (("pi", False, "missing"), ("opencode", False, "missing"), ("kilo", False, "missing"), ("local", True, "nomodel")):
+        self.voice.agent = None
+        with tempfile.TemporaryDirectory() as runtime, mock.patch.object(voice, "RUNTIME", Path(runtime)), \
+             mock.patch.object(voice, "default_agent", return_value=name), mock.patch.object(voice.subprocess, "Popen") as popen, \
+             mock.patch.object(agents, "local_model", return_value=None), mock.patch.object(agents.shutil, "which", return_value="/x" if there else None):
+          self.voice.said("hello", None)
+        self.assertEqual(popen.called, opens, (name, setting))
+        if not opens:
+          self.assertEqual(self.errors()[-1], what)
+
   def test_a_message_in_an_unknown_shape_is_skipped(self):
     self.voice.agent.read = mock.Mock(side_effect=AttributeError)
     self.voice.on_agent(self.voice.agent, {})
@@ -888,6 +901,29 @@ class Conversation(unittest.TestCase):
       self.voice.aloud, self.voice.mouth.installed.return_value = aloud, installed
       self.reply({"event": "text", "text": "Hi."})
       self.assertIn(("text", {"text": "Hi.", "aloud": expected}), self.out)
+
+  def test_an_agent_that_cannot_be_unsure_asks_before_every_change(self):
+    self.assertEqual(self.voice.settings["permissions"], "auto")
+    for name in agents.AGENTS:
+      for setting in ("auto", "manual", "never"):
+        self.voice.settings.put(permissions=setting)
+        self.voice.agent, self.voice.busy = None, False
+        with mock.patch.object(voice, "default_agent", return_value=name), mock.patch.object(agents, "trouble", return_value=""), \
+             mock.patch.object(agents, "start") as start:
+          self.voice.said("hello", None)
+        expected = "manual" if setting == "auto" and name in ("pi", "local", "opencode", "kilo") else setting
+        self.assertEqual(start.call_args[0][2], expected, (name, setting))
+
+  def test_one_that_asks_goes_on_and_one_that_just_acted_starts_again(self):
+    self.voice.settings.put(folder="/")
+    for had, again in (("manual", False), ("auto", True), ("never", True)):
+      self.voice.busy = False
+      self.voice.agent = mock.Mock(spec=agents.Pi, session=None, folder="/", permissions=had)
+      self.voice.agent.name = "pi"
+      with mock.patch.object(voice, "default_agent", return_value="pi"), mock.patch.object(agents, "trouble", return_value=""), \
+           mock.patch.object(agents, "start") as start:
+        self.voice.said("hello", None)
+      self.assertEqual(start.called, again, had)
 
   def test_permissions_reach_a_running_agent(self):
     self.put("permissions", "manual")

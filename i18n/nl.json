@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "alles toestaan",
   "permissions.auto": "bij twijfel",
   "permissions.manual": "vóór elke wijziging",
-  "permissions.acts": "%1 vraagt hiermee bijna nooit iets, maar doet het gewoon.",
   "permissions.own": "%1 heeft eigen regels voor wanneer het iets vraagt.",
   "set.folder": "startmap",
   "nospeech": "Voer setup-speech.sh uit vanuit de map van de plugin om antwoorden te horen.",

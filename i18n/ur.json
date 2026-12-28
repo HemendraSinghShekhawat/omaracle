@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "ہر چیز کی اجازت دیں",
   "permissions.auto": "شک ہونے پر",
   "permissions.manual": "ہر تبدیلی سے پہلے",
-  "permissions.acts": "اس ترتیب میں ⁨%1⁩ تقریباً کبھی نہیں پوچھتا، سیدھا کام کر دیتا ہے۔",
   "permissions.own": "کیا پوچھنا ہے، اس کے لیے ⁨%1⁩ کے اپنے اصول ہیں۔",
   "set.folder": "ابتدائی فولڈر",
   "nospeech": "جوابات سننے کے لیے پلگ ان کے فولڈر سے setup-speech.sh چلائیں۔",

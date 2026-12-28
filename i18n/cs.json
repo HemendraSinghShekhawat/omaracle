@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "povolit vše",
   "permissions.auto": "když si není jistý",
   "permissions.manual": "před každou změnou",
-  "permissions.acts": "%1 se s touto volbou téměř nikdy neptá a rovnou jedná.",
   "permissions.own": "%1 má vlastní pravidla, kdy se ptá.",
   "set.folder": "výchozí složka",
   "nospeech": "Chcete-li odpovědi slyšet, spusťte setup-speech.sh ze složky pluginu.",

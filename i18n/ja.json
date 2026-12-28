@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "すべて許可",
   "permissions.auto": "迷ったとき",
   "permissions.manual": "変更のたびに",
-  "permissions.acts": "この設定では %1 はほとんど確認せず、そのまま実行します。",
   "permissions.own": "いつ確認するかは %1 独自のルールで決まります。",
   "set.folder": "開始フォルダー",
   "nospeech": "返答を聞くには、プラグインのフォルダーから setup-speech.sh を実行してください。",

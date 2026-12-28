@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "zezwól na wszystko",
   "permissions.auto": "w razie wątpliwości",
   "permissions.manual": "przed każdą zmianą",
-  "permissions.acts": "%1 przy tym ustawieniu prawie nigdy nie pyta, tylko od razu działa.",
   "permissions.own": "%1 ma własne zasady co do tego, kiedy pyta.",
   "set.folder": "folder startowy",
   "nospeech": "Aby słyszeć odpowiedzi, uruchom setup-speech.sh z folderu wtyczki.",

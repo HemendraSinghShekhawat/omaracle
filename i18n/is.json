@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "leyfa allt",
   "permissions.auto": "í vafa",
   "permissions.manual": "fyrir hverja breytingu",
-  "permissions.acts": "%1 spyr næstum aldrei með þessari stillingu heldur framkvæmir bara.",
   "permissions.own": "%1 hefur eigin reglur um hvers er spurt.",
   "set.folder": "upphafsmappa",
   "nospeech": "Keyrðu setup-speech.sh úr möppu viðbótarinnar til að heyra svör.",

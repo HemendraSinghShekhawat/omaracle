@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "minden engedélyezése",
   "permissions.auto": "ha bizonytalan",
   "permissions.manual": "minden módosítás előtt",
-  "permissions.acts": "%1 ezzel szinte soha nem kérdez, egyszerűen cselekszik.",
   "permissions.own": "%1 saját szabályok szerint kérdez.",
   "set.folder": "kezdőmappa",
   "nospeech": "A válaszok hallgatásához futtasd a setup-speech.sh fájlt a bővítmény mappájából.",

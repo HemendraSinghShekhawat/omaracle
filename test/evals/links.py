@@ -3,7 +3,7 @@
 
   links.py [codex pi opencode kilo]
 
-Checks what Omaracle relies on: replies, steps, questions before a change, a refusal with other words, stop, and going on later.
+Checks what Omaracle relies on: replies, steps, questions before a change, a refusal, stop, and going on later.
 Every agent gets settings of its own in a temporary folder.
 """
 import json
@@ -177,11 +177,10 @@ def check(name):
       talk.tell(do="answer", id=seen[-1].get("id"), allow=True)
       talk.until("done")
       passed("does it after a yes", (work / "one").exists(), talk.log[-8:])
-      talk.say("make two", "ask", "done")
-      seen = talk.say("hello again")
-      while talk.log[-1]["event"] != "state" or talk.log[-1]["state"] != "idle":
-        seen += talk.until("state")
-      passed("takes other words for a no", not (work / "two").exists() and "I know" in reply(seen), seen)
+      seen = talk.say("make two", "ask", "done")
+      talk.tell(do="answer", id=seen[-1].get("id"), allow=False)
+      talk.until("done")
+      passed("takes a no", not (work / "two").exists() and "I know" in reply(talk.say("hello again")), talk.log[-8:])
       talk.say("slow", "text")
       began = time.monotonic()
       talk.tell(do="cancel")
@@ -193,7 +192,11 @@ def check(name):
       if name != "codex":
         # Codex has a model of OpenAI's review what it does, which isn't there.
         seen = talk.say("make three", "ask", "done")
-        passed("doesn't ask for everything in auto", seen[-1]["event"] == "done" and (work / "three").exists(), seen)
+        passed("asks in auto too", seen[-1]["event"] == "ask" and not (work / "three").exists(), seen)
+        talk.close()
+        talk = Talk(env, work, "never")
+        seen = talk.say("make four", "ask", "done")
+        passed("asks for nothing with never", seen[-1]["event"] == "done" and (work / "four").exists(), seen)
     except (AssertionError, OSError, subprocess.TimeoutExpired) as e:
       passed("finished", False, e)
     finally:

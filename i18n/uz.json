@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "hammasiga ruxsat berish",
   "permissions.auto": "ikkilanganda",
   "permissions.manual": "har bir oʻzgarishdan oldin",
-  "permissions.acts": "Bu sozlama bilan %1 deyarli hech qachon soʻramaydi, shunchaki bajaraveradi.",
   "permissions.own": "Nimani soʻrash boʻyicha %1 oʻz qoidalariga ega.",
   "set.folder": "boshlangʻich jild",
   "nospeech": "Javoblarni eshitish uchun plagin jildidagi setup-speech.sh ni ishga tushiring.",

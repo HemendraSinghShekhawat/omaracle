@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "tout autoriser",
   "permissions.auto": "en cas de doute",
   "permissions.manual": "avant chaque modification",
-  "permissions.acts": "Avec ce réglage, %1 ne demande presque jamais, il agit directement.",
   "permissions.own": "%1 a ses propres règles pour décider quand demander.",
   "set.folder": "dossier de départ",
   "nospeech": "Pour entendre les réponses, lancez setup-speech.sh depuis le dossier du plugin.",

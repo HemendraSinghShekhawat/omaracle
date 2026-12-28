@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "اسمح بكل شيء",
   "permissions.auto": "عند الشك",
   "permissions.manual": "قبل كل تغيير",
-  "permissions.acts": "مع هذا الخيار لا يسأل %1 تقريبًا أبدًا، بل ينفّذ مباشرة.",
   "permissions.own": "لدى %1 قواعده الخاصة لمتى يسأل.",
   "set.folder": "مجلد البدء",
   "nospeech": "لسماع الردود، شغّل setup-speech.sh من مجلد الإضافة.",

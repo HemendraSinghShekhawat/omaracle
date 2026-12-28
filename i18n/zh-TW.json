@@ -65,7 +65,6 @@
   "permissions.confirm.yes": "允許一切",
   "permissions.auto": "不確定時",
   "permissions.manual": "每次變更前",
-  "permissions.acts": "選擇此項時，%1 幾乎從不詢問，而是直接執行。",
   "permissions.own": "%1 對何時詢問有自己的規則。",
   "set.folder": "起始資料夾",
   "nospeech": "若要聽到回覆，請執行外掛資料夾中的 setup-speech.sh。",
